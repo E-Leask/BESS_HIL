@@ -129,9 +129,9 @@ $$\tau = R_{\text{pre}} \cdot C_{\text{bus}} = 50\ \Omega \times 0.0047\text{ F}
 **1.2. Pre-Charge Wait Duration**  
 Calculate the theoretical duration required for the bus capacitor to reach $95\%$ of pack voltage ($t \approx 3\tau$):
 
-$$t_{95\%} = 3 \cdot \tau$$
+$$t_{95\\%} = 3 \cdot \tau$$
 
-* **Calculated Duration ($t_{95\%}$):** ____________________ ms
+* **Calculated Duration ($t_{95\\%}$):** ____________________ ms
 
 **1.3. Contactor Interlock Condition**  
 What voltage threshold condition must Node 2 verify over CAN telemetry before energizing the Main Positive contactor?
